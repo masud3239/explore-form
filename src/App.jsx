@@ -4,6 +4,7 @@ import FormAction from "./component/Form/FormAction"
 import Footer from "./component/Footer/Footer"
 import ControlledField from "./component/Form/ControlledField"
 import UncontrolledField from "./component/Form/UncontrolledField"
+import HooksForm from "./component/Form/HooksForm"
 
 function App() {
  
@@ -23,7 +24,8 @@ function App() {
     <SimpleForm /> 
     <FormAction />  
     <ControlledField /> 
-    <UncontrolledField/> 
+    <UncontrolledField /> 
+    <HooksForm />
     <div className="divider divider-warning"></div>
     <Footer /> 
 </div>
