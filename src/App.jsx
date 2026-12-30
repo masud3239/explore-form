@@ -6,6 +6,7 @@ import ControlledField from "./component/Form/ControlledField"
 import UncontrolledField from "./component/Form/UncontrolledField"
 import HooksForm from "./component/Form/HooksForm"
 import ProductManagement from "./component/Product Management/ProductManagement"
+import FamilyTree from "./component/FamilyTree/FamilyTree"
 
 function App() {
  
@@ -28,6 +29,7 @@ function App() {
     <UncontrolledField /> 
     <HooksForm />
     <ProductManagement/> 
+    <FamilyTree /> 
     <div className="divider divider-warning"></div>
     <Footer /> 
 </div>
